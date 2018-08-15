@@ -1,7 +1,3 @@
--- Author: Hussain refaa> ### #
--- creation Date: 2018
--- Last Updated: 0000-00-00
--- Control Number:	xxxx-xxxx-xxxx-xxxx
--- Version: 0.0
--- Phone : +4915775148443
--- Email: refaa.hussain@gmail.com
+Author: Hussain refaa
+Phone : +4915775148443
+Email: refaa.hussain@gmail.com
